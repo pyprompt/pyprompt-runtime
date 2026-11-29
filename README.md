@@ -1,7 +1,7 @@
 # PyPrompt Runtime
 
 PyPrompt's Python for your own app: CPython 3.15 with SwiftPy and PyPrompt's core modules
-(`views`, `requests`, `audio`, `drawing`, `scenes`), as a prebuilt framework.
+(`views`, `requests`, `audio`, `drawing`, `scenes`, `icloud`), as a prebuilt framework.
 
 > **Not usable yet.** No release has been published, so `Package.swift` points at a
 > placeholder (version `0.0.0`, zero checksums) and the package doesn't resolve. The first
@@ -35,8 +35,8 @@ A Python `views` view becomes SwiftUI through `PyObject.reference.view`.
 
 ## Optional parts
 
-mlx, PIL, usdkit, git and iCloud are frameworks of their own, so an app pays only for those
-it uses. Turn on the package's trait for each (`MLX`, `PIL`, `USDKit`, `Git`, `iCloud`) in
+mlx, PIL, usdkit and git are frameworks of their own, so an app pays only for those
+it uses. Turn on the package's trait for each (`MLX`, `PIL`, `USDKit`, `Git`) in
 Xcode's package settings, then start them before anything else uses `pyprompt`:
 
 ```swift
@@ -45,8 +45,7 @@ let pyprompt = try PyPromptRuntime.start(parts: [.pil, .git])
 
 A part whose trait is off throws an `ImportError`. Traits apply to the whole project, so an
 app and its extensions get the same parts. mlx's simulator slice has no Metal
-kernels, so try mlx on a device. iCloud needs the app's own iCloud entitlement and
-container.
+kernels, so try mlx on a device.
 
 | Trait | Framework | Adds to an iOS app |
 |---|---|---|
@@ -54,10 +53,21 @@ container.
 | `PIL` | PyPromptPIL | 2.3 MB |
 | `USDKit` | PyPromptUSDKit | 1.1 MB |
 | `Git` | PyPromptGit | 1.8 MB |
-| `iCloud` | PyPromptiCloud | 0.1 MB |
 
 The core framework itself is 14.7 MB. Sizes are the frameworks unpacked, before App Store
 thinning.
+
+## iCloud
+
+`icloud` is a core module, off until the app names the container in its iCloud
+entitlement:
+
+```swift
+let pyprompt = try PyPromptRuntime.start(iCloudContainer: "iCloud.com.example.app")
+```
+
+Until then, `icloud`'s calls raise a `RuntimeError` instead of reaching CloudKit, which
+crashes an app that lacks the entitlement. An App Clip names its parent app's container.
 
 Releases carry PyPrompt's version numbers: the runtime and the app are released together.
 
