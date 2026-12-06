@@ -3,10 +3,6 @@
 PyPrompt's Python for your own app: CPython 3.15 with SwiftPy and PyPrompt's core modules
 (`views`, `requests`, `audio`, `drawing`, `scenes`, `icloud`), as a prebuilt framework.
 
-> **Not usable yet.** No release has been published, so `Package.swift` points at a
-> placeholder (version `0.0.0`, zero checksums) and the package doesn't resolve. The first
-> release fills them in.
-
 Requires Xcode 27.2 or newer, and iOS, macOS or visionOS 27. The framework is arm64 only,
 the simulators too.
 
@@ -74,8 +70,7 @@ Releases carry PyPrompt's version numbers: the runtime and the app are released 
 ## Sample
 
 `Sample/PyPromptSample.xcodeproj` is a SwiftUI app that calls a Python function and shows a
-Python view, from `Sample/src/hello`. It uses this folder's package, so it builds once a
-release exists.
+Python view, from `Sample/src/hello`. It uses this folder's package.
 
 ## Licenses
 
