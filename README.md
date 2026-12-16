@@ -67,10 +67,10 @@ crashes an app that lacks the entitlement. An App Clip names its parent app's co
 
 Releases carry PyPrompt's version numbers: the runtime and the app are released together.
 
-## Sample
+## An app from a project
 
-`Sample/PyPromptSample.xcodeproj` is a SwiftUI app that calls a Python function and shows a
-Python view, from `Sample/src/hello`. It uses this folder's package.
+`pyprompt build` in [pyprompt-sdk](https://pypi.org/project/pyprompt-sdk/) turns a PyPrompt
+project into an Xcode app project that uses this package, with the parts it imports.
 
 ## Licenses
 
