@@ -892,7 +892,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ## libgit2 (PyPromptGit)
 
 ```text
-Source: https://github.com/libswiftpy/libgit2/tree/6d8a35e797c7d8d28b5b4bef414b6578f84b429e
+Source: https://github.com/libswiftpy/libgit2/tree/4b1ccfb988e5fd8c548c92b5343523a23b703134
 
  libgit2 is Copyright (C) the libgit2 contributors,
  unless otherwise stated. See the AUTHORS file for details.
