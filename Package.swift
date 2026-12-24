@@ -3,13 +3,13 @@
 import PackageDescription
 
 // PyPrompt's Scripts/release-runtime.sh sets these for each release.
-let version = "2.5.1"
-let runtimeChecksum = "5405b881ccbb45a66c662e327b0a28eb73334dcb0cc78a1ed55be2db13ba03fc"
-let interfacesChecksum = "838c8a4b7583e9321017d532cadb67c1fc2ee4cb6bfaa0cc0b7430a32c94f6e3"
-let mlxChecksum = "207570d2b94184bee9269cebc75ab47b0e93825ba5c6f6039ba6074576310842"
-let pilChecksum = "63c177b032c2fd9a3e855a116565d87096114434bd32e0bcc5c5825af8b3c408"
-let usdkitChecksum = "6c13f45a1efc4a636b75d734957ec5f31d1111f17129cffa9ba7a9550ec1c301"
-let gitChecksum = "cb82e45550bb03785d552c2f3e918a6a52bf20174adbc51e51a1e7665be6fb54"
+let version = "2.6.0-alpha.1"
+let runtimeChecksum = "a5115528460f342f931d7a4f2145b3d6c56163f0bed81d8e4006e483809b8535"
+let interfacesChecksum = "72788fbbe91a91f49a543b3b6a4279be0a1606e540c19fb8a3b0c84c6b640a4d"
+let mlxChecksum = "e8d35f9b580ecf1ad09a3be60beb4d227c437be0902bdb6c9fdedbb7b7a023a4"
+let pilChecksum = "057e7a89c8df82039d5b350a67bd05e85466f7a6ab4d72685110082c672b2354"
+let usdkitChecksum = "a26fd3a5560814ca9c5cb6fc740fd0248adca6ecd16bcb5dd755a32b357b86b9"
+let gitChecksum = "f22a9f6528fa478b6203cf0a82b9aeba343244a76e0cbb4a69de7f16f6e9cf1b"
 
 let releases = "https://github.com/pyprompt/pyprompt-runtime/releases/download/\(version)"
 
